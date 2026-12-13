@@ -56,16 +56,10 @@ Game Programmer (Intern) at RingZero Game Studio. (Jun - Dec 2022)
 #### 2026
 - PBC AI Office
     - A multi-agent Claude Code workspace that runs my game, video and tools projects.
-- ForLiveTiktok
-    - A TikTok LIVE interactive game where viewers appear as characters and boost them with chat, likes and gifts.
-- Merge Drop Satisfy
-    - An auto-run Unity 2D merge simulation that produces short-form videos.
-- 3 Floor V2
-    - A physics pork-belly flipping game, rebuilt from scratch in Unity 6.
-- PBC Tools
-    - Unity Editor tools built for sale.
 
 #### 2025
+- Cat vs Cucumber at View Passion Co. ltd. (2025 - Present)
+    - A free-to-play idle tower defense mobile game with roguelite and gacha mechanics.
 - Garena Game Jam 2025 at Dhurakij Pundit University
     - 🏆 Get Best Gameplay Mechanics Award.
     - Run 4 Blood. [Download Here (itch.io)](https://werasilz.itch.io/run-4-blood)
