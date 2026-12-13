@@ -16,7 +16,7 @@ Bachelor of Technology Program in Computer Game Multimedia at Rangsit University
 ### WORK EXPERIENCE
 
 Game Developer at View Passion Co. ltd. (Jan 2024 - Present)
-- Develop and maintain a 2D mobile live-ops game in Unity 2022.3 LTS
+- Develop and maintain a 2D mobile live-ops game in Unity
 - Build Unity Editor tools and AI-assisted workflows to speed up production
 
 Game Developer at Rievel Games Co. ltd. (Jun - Dec 2023)
