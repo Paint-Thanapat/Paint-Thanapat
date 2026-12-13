@@ -65,7 +65,14 @@ Game Programmer (Intern) at RingZero Game Studio. (Jun - Dec 2022)
 - PBC Tools
     - Unity Editor tools built for sale.
 
+#### 2025
+- Garena Game Jam 2025 at Dhurakij Pundit University
+    - 🏆 Get Best Gameplay Mechanics Award.
+    - Run 4 Blood. [Download Here (itch.io)](https://werasilz.itch.io/run-4-blood)
+
 #### 2024
+- Evermoon at View Passion Co. ltd.
+    - A 5v5 three-lane MOBA game. [Game Info](https://games.gg/evermoon)
 - Global Game Jam 2024 at ANT x Dhurakij Pundit University Jam Site
     - 🏆 Get 2nd Place Award.
     - Yes, I'm drunk. [Video](https://www.youtube.com/watch?v=yFl2z8ZuZWY) / [Download Here (itch.io)](https://werasilz.itch.io/yes-im-drunk)
