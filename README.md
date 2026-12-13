@@ -40,8 +40,8 @@ Game Programmer (Intern) at RingZero Game Studio. (Jun - Dec 2022)
     - ![C Sharp](https://img.shields.io/badge/-CSharp-05122A?style=flat&logo=CSharp)&nbsp; 7 Years Experience.
     - ![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=TypeScript)&nbsp; 8 Months Experience.
 - Photo Editor & Create Sprites for Game
-    - ![Illustrator](https://img.shields.io/badge/-Illustrator-05122A?style=flat&logo=adobe-illustrator)&nbsp; 7 Years Experience.
-    - ![Photoshop](https://img.shields.io/badge/-Photoshop-05122A?style=flat&logo=adobe-photoshop)&nbsp; 7 Years Experience.
+    - ![Illustrator](https://img.shields.io/badge/-Illustrator-05122A?style=flat&logo=adobe-illustrator)&nbsp; 4 Years Experience.
+    - ![Photoshop](https://img.shields.io/badge/-Photoshop-05122A?style=flat&logo=adobe-photoshop)&nbsp; 4 Years Experience.
 - Create Model for Particle Effect
     - ![Blender](https://img.shields.io/badge/-Blender-05122A?style=flat&logo=Blender)&nbsp; 1 Month Experience.
 - AI-Assisted Development
